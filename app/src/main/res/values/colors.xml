@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="purple">#3C162F</color>
+    <color name="ocean">#EDF6F9</color>
+    <color name="ocean_breeze">#CAF0F8</color>
+    <color name="rose_petal">#CBEEF3</color>
+    <color name="dark_black">#1E1B18</color>
+</resources>

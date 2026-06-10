@@ -1,0 +1,17 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <Style name="Theme.Campsite_Commander" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+    <style name="Theme.app.SplashScreen" parent="Theme.app.SplashScreen">
+
+        <item name="android:windowSplashScreenBackground"> @color/purple</item>
+        <item name="android:windowSplashScreenAnimatedIcon"> @drawable/camping_transparent </item>
+        <item name="windowSplashScreenTheme"> @style/Theme.app.SplashScreen </item>
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+
+    <style name="Theme.app.SplashScreen" parent="Theme.app.SplashScreen"/>
+    <Style name="Theme.Campsite_Commander" parent="Theme.MaterialComponents.DayNight.DarkActionBar"/>
+
+</resources>
